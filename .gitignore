@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Numba JIT cache
+.numba_cache/
+
+# Matplotlib config (some setups create this)
+.mplconfig/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated outputs (large; regenerate from the script when needed)
+outputs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
